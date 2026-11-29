@@ -401,7 +401,7 @@ export default function PokemonDetailPageZh() {
 
               <div className="hidden md:flex gap-3 mb-4 flex-wrap">
                 <a
-                  href="https://scrabby.abiting.cc/pokemon-champions"
+                  href="https://abitingpokedex.com/sp-calculator-zh/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-gradient-to-r from-purple-500 to-purple-600 text-white font-bold rounded-full hover:from-purple-600 hover:to-purple-700 transition-all shadow-lg text-base whitespace-nowrap"
@@ -460,7 +460,7 @@ export default function PokemonDetailPageZh() {
           {/* Champions SP Calculator Link - Mobile */}
           <div className="md:hidden p-4 bg-gradient-to-r from-purple-50 to-purple-100 text-center border-b border-gray-200">
             <a
-              href="https://scrabby.abiting.cc/pokemon-champions"
+              href="https://abitingpokedex.com/sp-calculator-zh/"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-gradient-to-r from-purple-500 to-purple-600 text-white font-bold rounded-full hover:from-purple-600 hover:to-purple-700 transition-all shadow-lg"
