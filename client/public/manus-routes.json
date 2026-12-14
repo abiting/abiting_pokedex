@@ -1,0 +1,11 @@
+{
+  "routes": [
+    { "path": "/", "title": "List of Pokémon" },
+    { "path": "/pokemon/pumpkaboo", "title": "Pumpkaboo redirect" },
+    { "path": "/pokemon/toxtricity", "title": "Toxtricity redirect" },
+    { "path": "/pokemon/wormadam", "title": "Wormadam redirect" },
+    { "path": "/pokemon/:name/zh/", "title": "繁體中文寶可夢詳細頁" },
+    { "path": "/pokemon/:name/", "title": "Pokémon detail" },
+    { "path": "/about/", "title": "About" }
+  ]
+}

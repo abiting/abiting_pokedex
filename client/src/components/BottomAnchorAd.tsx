@@ -23,30 +23,20 @@ export default function BottomAnchorAd({ onClose }: BottomAnchorAdProps) {
   const usesFoneloraAd = isChinesePage && hasKnownPokemonNumber && (pokemonNumber <= 200 || usesCoaiFoneloraAd);
   const usesPikminFoneloraAd = isChinesePage && hasKnownPokemonNumber && pokemonNumber >= 333 && pokemonNumber <= 555;
   const usesOfficeAlternativesAd = isChinesePage && hasKnownPokemonNumber && pokemonNumber >= 678 && pokemonNumber <= 778;
-  const usesEnglishFoneloraAd = !isChinesePage && hasKnownPokemonNumber;
-  const usesEnglishComparisonAd = usesEnglishFoneloraAd && pokemonNumber >= 600 && pokemonNumber <= 800;
   const usesChineseAbiUrlAd = isChinesePage && hasKnownPokemonNumber && !usesFoneloraAd && !usesPikminFoneloraAd && !usesOfficeAlternativesAd;
-  const shouldRenderAd = hasKnownPokemonNumber && (usesEnglishFoneloraAd || usesFoneloraAd || usesPikminFoneloraAd || usesOfficeAlternativesAd || usesChineseAbiUrlAd);
-  const destination = usesEnglishFoneloraAd
-    ? usesEnglishComparisonAd
-      ? "https://fonelora.sjv.io/gR0vB9"
-      : "https://fonelora.sjv.io/c/8336561/3917340/52912"
-    : usesChineseAbiUrlAd
-      ? "https://abiurl.me"
-      : usesCoaiFoneloraAd
+  const shouldRenderAd = isChinesePage && hasKnownPokemonNumber;
+  const destination = usesChineseAbiUrlAd
+    ? "https://abiurl.me"
+    : usesCoaiFoneloraAd
       ? "https://coai.abiting.cc/archives/2899"
       : usesOfficeAlternativesAd
         ? "https://app.abiting.cc/archives/3932"
         : usesPikminFoneloraAd
           ? "https://app.abiting.cc/archives/5672"
           : "https://app.abiting.cc/archives/4656";
-  const imageSource = usesEnglishFoneloraAd
-    ? usesEnglishComparisonAd
-      ? "https://abitingpokedex.com/wp-content/uploads/2026/11/Fonelora_Banner_AI_1512x300.jpg"
-      : "https://abitingpokedex.com/wp-content/uploads/2026/11/Bazaart_2026-11-27_225356.jpeg"
-    : usesChineseAbiUrlAd
-      ? "https://abitingpokedex.com/wp-content/uploads/2026/09/Bazaart_F9090110-0349-4151-A75B-BBC9D0F1E137-scaled.jpeg"
-      : usesOfficeAlternativesAd
+  const imageSource = usesChineseAbiUrlAd
+    ? "https://abitingpokedex.com/wp-content/uploads/2026/09/Bazaart_F9090110-0349-4151-A75B-BBC9D0F1E137-scaled.jpeg"
+    : usesOfficeAlternativesAd
       ? "https://app.abiting.cc/wp-content/uploads/2026/11/Bazaart_2026-11-13_120056.jpeg"
       : usesPikminFoneloraAd
         ? "https://abitingpokedex.com/wp-content/uploads/2026/11/pikmin_bloom_banner_fullcontent_2560x470.jpg"
@@ -88,11 +78,9 @@ export default function BottomAnchorAd({ onClose }: BottomAnchorAdProps) {
             <img
               src={imageSource}
               alt={
-                usesEnglishFoneloraAd
-                  ? "Fonelora Location Changer — Play Location-Based Games From Home"
-                  : usesChineseAbiUrlAd
-                    ? "AbiURL 免費短網址服務"
-                    : usesOfficeAlternativesAd
+                usesChineseAbiUrlAd
+                  ? "AbiURL 免費短網址服務"
+                  : usesOfficeAlternativesAd
                     ? "Microsoft Office 替代軟體介紹"
                     : usesPikminFoneloraAd
                       ? "Fonelora 2026 皮克敏飛人教學"
