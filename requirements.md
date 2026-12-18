@@ -2,6 +2,10 @@
 
 網站維持 React／Vite 純前端架構，正式站為 `https://list.abitingpokedex.com`，使用 GitHub Pages；以 Vite 建置後執行 `node generate-pokemon-pages.mjs` 產生靜態頁面，不在 GitHub Pages 執行後端。中英文詳細頁、canonical 與 sitemap 使用尾斜線。
 
+## 首頁導覽
+
+首頁頁首的 Champions SP Calculator 右側新增「Abiting's DigiDex」按鈕，連至 `https://digidex.abiting.cc`，沿用 Calculator 的樣式與開新分頁行為。原 Calculator 連結不變；窄螢幕允許按鈕換行，避免溢出。
+
 ## 自訂底部 banner
 
 所有 1,025 個英文寶可夢詳細頁移除 Fonelora location changer banner，包含原 #600–800 對照組。英文頁不顯示自訂底部 banner、關閉按鈕或對應 spacer。

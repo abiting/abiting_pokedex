@@ -281,7 +281,7 @@ export default function Home() {
     <div className="min-h-screen bg-gradient-to-br from-purple-600 via-purple-700 to-indigo-800">
       <div>
         <div className="mx-auto max-w-7xl px-4 py-6">
-          <div className="mb-4 flex items-center justify-center">
+          <div className="mb-4 flex flex-wrap items-center justify-center gap-3">
             <a
               href="https://abitingpokedex.com"
               target="_blank"
@@ -290,6 +290,14 @@ export default function Home() {
             >
               <span className="text-xl">⚡</span>
               <span>Champions SP Calculator</span>
+            </a>
+            <a
+              href="https://digidex.abiting.cc"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-purple-500 to-purple-600 px-6 py-3 font-bold text-white shadow-lg transition-all hover:from-purple-600 hover:to-purple-700"
+            >
+              <span>Abiting's DigiDex</span>
             </a>
           </div>
 
