@@ -4,7 +4,7 @@
 
 ## 首頁導覽
 
-首頁頁首的 Champions SP Calculator 右側新增「Abiting's DigiDex」按鈕，連至 `https://digidex.abiting.cc`，沿用 Calculator 的樣式與開新分頁行為。原 Calculator 連結不變；窄螢幕允許按鈕換行，避免溢出。
+首頁頁首的 Champions SP Calculator 右側新增「Abiting's DigiDex」按鈕，文字前加入與 Calculator 相同的閃電圖示，連至 `https://digidex.abiting.cc`，沿用 Calculator 的樣式與開新分頁行為。原 Calculator 連結不變；窄螢幕允許按鈕換行，避免溢出。
 
 ## 自訂底部 banner
 

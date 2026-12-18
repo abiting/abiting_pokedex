@@ -297,6 +297,7 @@ export default function Home() {
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-purple-500 to-purple-600 px-6 py-3 font-bold text-white shadow-lg transition-all hover:from-purple-600 hover:to-purple-700"
             >
+              <span className="text-xl">⚡</span>
               <span>Abiting's DigiDex</span>
             </a>
           </div>
